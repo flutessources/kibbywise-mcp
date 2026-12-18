@@ -1,0 +1,13 @@
+{
+  "name": "kibbywise",
+  "version": "1.0.0",
+  "description": "Compare 2,589 European pet nutrition, habitat, harness, UVB lighting and care products across 5 species families (dog, cat, small mammals, birds, reptiles) and calculate FEDIAF daily rations & monthly EUR budgets.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "kibbywise": {
+      "description": "Read-only KibbyWise MCP server (search_pet_products, inspect_pet_product, compare_pet_products, calculate_pet_ration, build_pet_starter_kit) over 2,589 verified European pet items.",
+      "httpUrl": "https://kibbywise.com/api/mcp",
+      "timeout": 30000
+    }
+  }
+}

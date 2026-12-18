@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.flutessources/kibbywise-mcp",
+  "title": "KibbyWise — European Pet Food, Ration & Gear Comparator",
+  "description": "European pet food, FEDIAF ration & gear comparator across 2,589 products and 5 species families.",
+  "repository": {
+    "url": "https://github.com/flutessources/kibbywise-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://kibbywise.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kibbywise.com/api/mcp"
+    }
+  ]
+}
